@@ -1,0 +1,278 @@
+{
+  "Tribe of Levi": {
+    "id": "recuYvXjZsXumRLPL",
+    "enGroupName": "Tribe of Levi",
+    "zh": {
+      "canonicalName": "利未支派",
+      "summary": "以色列十二支派之一，专责会幕与圣殿祭司及利未人职事"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Benjamin": {
+    "id": "recDMQg1nEIjMnZ58",
+    "enGroupName": "Tribe of Benjamin",
+    "zh": {
+      "canonicalName": "便雅悯支派",
+      "summary": "以色列十二支派之一，扫罗王与使徒保罗所属支派"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Joseph": {
+    "id": "rec4hpOWgtnNNXWSJ",
+    "enGroupName": "Tribe of Joseph",
+    "zh": {
+      "canonicalName": "约瑟支派",
+      "summary": "雅各之子约瑟的后裔，分立为以法莲与玛拿西两个半支派"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Judah": {
+    "id": "reciI2noa29XOlF3E",
+    "enGroupName": "Tribe of Judah",
+    "zh": {
+      "canonicalName": "犹大支派",
+      "summary": "以色列十二支派之一，大卫王室与耶稣肉身家谱所属支派"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Genealogy of Jesus": {
+    "id": "rechHR2dYztVvgNWa",
+    "enGroupName": "Genealogy of Jesus",
+    "zh": {
+      "canonicalName": "耶稣家谱",
+      "summary": "马太福音与路加福音所记耶稣基督的先祖谱系"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Reuben": {
+    "id": "recwaeE7xPtLQrgEJ",
+    "enGroupName": "Tribe of Reuben",
+    "zh": {
+      "canonicalName": "流便支派",
+      "summary": "以色列十二支派之一，雅各长子流便的后裔，定居约旦河东"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Asher": {
+    "id": "recDbqwwwM8CIHQ7b",
+    "enGroupName": "Tribe of Asher",
+    "zh": {
+      "canonicalName": "亚设支派",
+      "summary": "以色列十二支派之一，位于迦南北境沿海一带"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Gad": {
+    "id": "recLFeuBGwEeYYFWm",
+    "enGroupName": "Tribe of Gad",
+    "zh": {
+      "canonicalName": "迦得支派",
+      "summary": "以色列十二支派之一，定居约旦河东基列地"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Dan": {
+    "id": "recMcWETuGovYX3t8",
+    "enGroupName": "Tribe of Dan",
+    "zh": {
+      "canonicalName": "但支派",
+      "summary": "以色列十二支派之一，后迁往以色列极北拉亿（但城）"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Zebulun": {
+    "id": "recIkGAnMRfAU1jgS",
+    "enGroupName": "Tribe of Zebulun",
+    "zh": {
+      "canonicalName": "西布伦支派",
+      "summary": "以色列十二支派之一，位于加利利南部地区"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Naphtali": {
+    "id": "recvLnTX1XqhvGBx8",
+    "enGroupName": "Tribe of Naphtali",
+    "zh": {
+      "canonicalName": "拿弗他利支派",
+      "summary": "以色列十二支派之一，位于加利利湖以北及西岸山地"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Simeon": {
+    "id": "recvnLGddvfa6P9fU",
+    "enGroupName": "Tribe of Simeon",
+    "zh": {
+      "canonicalName": "西缅支派",
+      "summary": "以色列十二支派之一，产业坐落于犹大支派境内南地"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Tribe of Issachar": {
+    "id": "recad5Sz0E9gKbWYe",
+    "enGroupName": "Tribe of Issachar",
+    "zh": {
+      "canonicalName": "以萨迦支派",
+      "summary": "以色列十二支派之一，位于耶斯列平原一带"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Apostles": {
+    "id": "recDquhyNAst5bTvn",
+    "enGroupName": "Apostles",
+    "zh": {
+      "canonicalName": "使徒",
+      "summary": "耶稣所拣选并差遣的十二使徒及初期教会使徒"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Apostles (The Eleven)": {
+    "id": "recb9l9ttaZlODOFV",
+    "enGroupName": "Apostles (The Eleven)",
+    "zh": {
+      "canonicalName": "十一位使徒",
+      "summary": "加略人犹大离世后、马提亚补选前的十一位使徒"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Apostles (Post-Ascension)": {
+    "id": "recBC0I2HaciTQbaa",
+    "enGroupName": "Apostles (Post-Ascension)",
+    "zh": {
+      "canonicalName": "升天后的使徒",
+      "summary": "耶稣升天后（含马提亚、保罗、巴拿巴等）的初期教会使徒群体"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Line of Cain": {
+    "id": "reczbTTVKjfGyCOJS",
+    "enGroupName": "Line of Cain",
+    "zh": {
+      "canonicalName": "该隐后裔",
+      "summary": "亚当长子该隐一脉的后代谱系"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Nation of Israel": {
+    "id": "recsTcOXoP1DEM5lL",
+    "enGroupName": "Nation of Israel",
+    "zh": {
+      "canonicalName": "以色列民族",
+      "summary": "雅各（以色列）后裔所组成的立约选民群体"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Disciples of John": {
+    "id": "rece1YqBLVhuMs8zW",
+    "enGroupName": "Disciples of John",
+    "zh": {
+      "canonicalName": "约翰的门徒",
+      "summary": "施洗约翰的门徒群体"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Pharisees": {
+    "id": "recbqH6urBQvfVPz1",
+    "enGroupName": "Pharisees",
+    "zh": {
+      "canonicalName": "法利赛人",
+      "summary": "第二圣殿时期重视摩西律法与口传传统的犹太教派"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Scribes": {
+    "id": "recpa0oGIarzpwKkL",
+    "enGroupName": "Scribes",
+    "zh": {
+      "canonicalName": "文士",
+      "summary": "专司抄写、研读与教导律法的经学家群体"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Sadducees": {
+    "id": "recKp5SL9R1I8Ll9D",
+    "enGroupName": "Sadducees",
+    "zh": {
+      "canonicalName": "撒都该人",
+      "summary": "与圣殿祭司贵族关系密切、只认摩西五经权威且不信复活的犹太教派"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  },
+  "Chief Priests": {
+    "id": "recFhfVJ2TDcWu6Gj",
+    "enGroupName": "Chief Priests",
+    "zh": {
+      "canonicalName": "祭司长",
+      "summary": "管理耶路撒冷圣殿与犹太公会事务的高级祭司阶层"
+    },
+    "provenance": {
+      "nameSource": "manual_verified",
+      "reviewStatus": "verified"
+    }
+  }
+}

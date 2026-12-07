@@ -1,0 +1,97 @@
+{
+  "generated_at_utc": "2026-12-07T06:44:08.282168+00:00",
+  "project": "theographic-bible-metadata-zh",
+  "theographic_commit": "4886c5adb73e2237463cc35d3e97cb4a8614fabd",
+  "upstream_files": [
+    {
+      "path": "theographic/json/books.json",
+      "size_bytes": 1239777,
+      "sha256": "9691ad777959debfb9cfd0fb33b617d202231a8de578d10201bf12b4c0e508c1",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/chapters.json",
+      "size_bytes": 1889242,
+      "sha256": "2fec60cb1ed5c938932162fc09f86f62ea43df74f6a9f91eb87b1eb8384c4898",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/verses.json",
+      "size_bytes": 37323272,
+      "sha256": "5cc1282fa32a96c2f06f10e68dceb7c4696971a1254e25a8b7eed69745c36542",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/people.json",
+      "size_bytes": 5064521,
+      "sha256": "3b250b9effb71a5b99ee0aa73dd650fc5e441242c509a4cd781dee55b0507448",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/places.json",
+      "size_bytes": 2750970,
+      "sha256": "bd49b5e416a7bfaaedeb8ecc8004e04a1c4cec417e4e790cd3d42d949bc0de84",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/peopleGroups.json",
+      "size_bytes": 43927,
+      "sha256": "3f0acd8f867fd0eaa15fc7f6f6287cae7dd92cf94a34e9d685967b4985d0e080",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/events.json",
+      "size_bytes": 1960098,
+      "sha256": "dfc50b7486fceb2979e576ba8654aa16ceb7484415775319e9bdd284ef4033ba",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/definitions.json",
+      "size_bytes": 7506818,
+      "sha256": "862ab5f14c969517976f7b9ec9e06ab98cbfc6e574a07352322e8319fbbae6ce",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/json/easton.json",
+      "size_bytes": 6223301,
+      "sha256": "7cb128e76fc942f368dd0f2aeb9ff95f6345295f35b6e03c784ba909191c3cf6",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "theographic/data-quality/issues.yaml",
+      "size_bytes": 405412,
+      "sha256": "893403d89298fa80b470735c46921c2ff54b8a3464283ea1f458e3b873668984",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "stepbible/TIPNR.txt",
+      "size_bytes": 8202454,
+      "sha256": "d595b9163d32a400bb0ef96b27a6de58335a63da840b82531fe9f5e1d16a318c",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "ubs/hebrew_UBSHebrewDic-v0.9.4-zh-hans.JSON",
+      "size_bytes": 24350643,
+      "sha256": "88d9ea587314b5136276883ca943a2f967ca252a5f2662f5686f9b2f21a0ea28",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "ubs/greek_UBSGreekNTDic-v1.1-zh-hans.JSON",
+      "size_bytes": 15407307,
+      "sha256": "e0c5acb6564a25f8666d77b62b9c67347119bddb1bf482eeb3d793edd8b85654",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "cuv/midvash_cuvs.json",
+      "size_bytes": 5832029,
+      "sha256": "75f9998e298da36523a78610e2fc3dc5b4f657ee0e4d5f987546d2b7e14fda84",
+      "license": "Public Domain (1919 CUV)"
+    },
+    {
+      "path": "cuv/fhl_extracted/bible_gb_little.db",
+      "size_bytes": 21102592,
+      "sha256": "bf65d8f509876bb841f40400ea48cfda5bead3984d37258d1f9f0f155f8bc540",
+      "license": "Open Source / Public Domain (FHL UNV + Strong's)"
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "Gen": {
+    "id": "recIFusdNl6d8dj3L",
+    "osisName": "Gen",
+    "bookOrder": 1,
+    "nameZh": "创世记",
+    "shortNameZh": "创",
+    "bookDivZh": "摩西五经",
+    "testamentZh": "旧约"
+  },
+  "Exod": {
+    "id": "recsr5TGvFGOwA5SZ",
+    "osisName": "Exod",
+    "bookOrder": 2,
+    "nameZh": "出埃及记",
+    "shortNameZh": "出",
+    "bookDivZh": "摩西五经",
+    "testamentZh": "旧约"
+  },
+  "Lev": {
+    "id": "rec6qL6gTvX4tUw4A",
+    "osisName": "Lev",
+    "bookOrder": 3,
+    "nameZh": "利未记",
+    "shortNameZh": "利",
+    "bookDivZh": "摩西五经",
+    "testamentZh": "旧约"
+  },
+  "Num": {
+    "id": "recs5u7KfYwwEE6JO",
+    "osisName": "Num",
+    "bookOrder": 4,
+    "nameZh": "民数记",
+    "shortNameZh": "民",
+    "bookDivZh": "摩西五经",
+    "testamentZh": "旧约"
+  },
+  "Deut": {
+    "id": "rec2LnZw7EoTWReC0",
+    "osisName": "Deut",
+    "bookOrder": 5,
+    "nameZh": "申命记",
+    "shortNameZh": "申",
+    "bookDivZh": "摩西五经",
+    "testamentZh": "旧约"
+  },
+  "Josh": {
+    "id": "rec5dSv8N1iv8z9uC",
+    "osisName": "Josh",
+    "bookOrder": 6,
+    "nameZh": "约书亚记",
+    "shortNameZh": "书",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "Judg": {
+    "id": "reczL2ckRW1qHvVfe",
+    "osisName": "Judg",
+    "bookOrder": 7,
+    "nameZh": "士师记",
+    "shortNameZh": "士",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "Ruth": {
+    "id": "recZuCb9Bn0RErpsL",
+    "osisName": "Ruth",
+    "bookOrder": 8,
+    "nameZh": "路得记",
+    "shortNameZh": "得",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "1Sam": {
+    "id": "rec4GS8yWh2R4mpdB",
+    "osisName": "1Sam",
+    "bookOrder": 9,
+    "nameZh": "撒母耳记上",
+    "shortNameZh": "撒上",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "2Sam": {
+    "id": "recMYdxLC2GjLRomD",
+    "osisName": "2Sam",
+    "bookOrder": 10,
+    "nameZh": "撒母耳记下",
+    "shortNameZh": "撒下",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "1Kgs": {
+    "id": "reconzJEzr8kOsb3j",
+    "osisName": "1Kgs",
+    "bookOrder": 11,
+    "nameZh": "列王纪上",
+    "shortNameZh": "王上",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "2Kgs": {
+    "id": "recutYqTqunXPJKQO",
+    "osisName": "2Kgs",
+    "bookOrder": 12,
+    "nameZh": "列王纪下",
+    "shortNameZh": "王下",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "1Chr": {
+    "id": "rec2ZFQHqI4eUjhqX",
+    "osisName": "1Chr",
+    "bookOrder": 13,
+    "nameZh": "历代志上",
+    "shortNameZh": "代上",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "2Chr": {
+    "id": "rec410yOewjNfbeE3",
+    "osisName": "2Chr",
+    "bookOrder": 14,
+    "nameZh": "历代志下",
+    "shortNameZh": "代下",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "Ezra": {
+    "id": "recit4Q50QB9nM3q2",
+    "osisName": "Ezra",
+    "bookOrder": 15,
+    "nameZh": "以斯拉记",
+    "shortNameZh": "拉",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "Neh": {
+    "id": "rec3WEGPl0a1PS0cC",
+    "osisName": "Neh",
+    "bookOrder": 16,
+    "nameZh": "尼希米记",
+    "shortNameZh": "尼",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "Esth": {
+    "id": "rec6yHFZ6w7UUw5Cu",
+    "osisName": "Esth",
+    "bookOrder": 17,
+    "nameZh": "以斯帖记",
+    "shortNameZh": "斯",
+    "bookDivZh": "历史书",
+    "testamentZh": "旧约"
+  },
+  "Job": {
+    "id": "recOA8nVVhKs30PSI",
+    "osisName": "Job",
+    "bookOrder": 18,
+    "nameZh": "约伯记",
+    "shortNameZh": "伯",
+    "bookDivZh": "Poetry-Wisdom",
+    "testamentZh": "旧约"
+  },
+  "Ps": {
+    "id": "recKXZXO6cJwk2SxO",
+    "osisName": "Ps",
+    "bookOrder": 19,
+    "nameZh": "诗篇",
+    "shortNameZh": "诗",
+    "bookDivZh": "Poetry-Wisdom",
+    "testamentZh": "旧约"
+  },
+  "Prov": {
+    "id": "recRLdYtz1vjdW7yd",
+    "osisName": "Prov",
+    "bookOrder": 20,
+    "nameZh": "箴言",
+    "shortNameZh": "箴",
+    "bookDivZh": "Poetry-Wisdom",
+    "testamentZh": "旧约"
+  },
+  "Eccl": {
+    "id": "recd3p656hOWx95Jk",
+    "osisName": "Eccl",
+    "bookOrder": 21,
+    "nameZh": "传道书",
+    "shortNameZh": "传",
+    "bookDivZh": "Poetry-Wisdom",
+    "testamentZh": "旧约"
+  },
+  "Song": {
+    "id": "recnUwcJABJVgZDCI",
+    "osisName": "Song",
+    "bookOrder": 22,
+    "nameZh": "雅歌",
+    "shortNameZh": "歌",
+    "bookDivZh": "Poetry-Wisdom",
+    "testamentZh": "旧约"
+  },
+  "Isa": {
+    "id": "recr2ic6Ws3R14a5I",
+    "osisName": "Isa",
+    "bookOrder": 23,
+    "nameZh": "以赛亚书",
+    "shortNameZh": "赛",
+    "bookDivZh": "大先知书",
+    "testamentZh": "旧约"
+  },
+  "Jer": {
+    "id": "rec3jLxfw7hvvvw7J",
+    "osisName": "Jer",
+    "bookOrder": 24,
+    "nameZh": "耶利米书",
+    "shortNameZh": "耶",
+    "bookDivZh": "大先知书",
+    "testamentZh": "旧约"
+  },
+  "Lam": {
+    "id": "recdT4VI6VdkEzixN",
+    "osisName": "Lam",
+    "bookOrder": 25,
+    "nameZh": "耶利米哀歌",
+    "shortNameZh": "哀",
+    "bookDivZh": "Poetry-Wisdom",
+    "testamentZh": "旧约"
+  },
+  "Ezek": {
+    "id": "recqSg3DygQ97p2n7",
+    "osisName": "Ezek",
+    "bookOrder": 26,
+    "nameZh": "以西结书",
+    "shortNameZh": "结",
+    "bookDivZh": "大先知书",
+    "testamentZh": "旧约"
+  },
+  "Dan": {
+    "id": "recJZDGEIEZOMQVFU",
+    "osisName": "Dan",
+    "bookOrder": 27,
+    "nameZh": "但以理书",
+    "shortNameZh": "但",
+    "bookDivZh": "大先知书",
+    "testamentZh": "旧约"
+  },
+  "Hos": {
+    "id": "rect9laYKg0Xd0Uzg",
+    "osisName": "Hos",
+    "bookOrder": 28,
+    "nameZh": "何西阿书",
+    "shortNameZh": "何",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Joel": {
+    "id": "recJhMBucEbOC6FyV",
+    "osisName": "Joel",
+    "bookOrder": 29,
+    "nameZh": "约珥书",
+    "shortNameZh": "珥",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Amos": {
+    "id": "rec5weNA8SDG9Gk1x",
+    "osisName": "Amos",
+    "bookOrder": 30,
+    "nameZh": "阿摩司书",
+    "shortNameZh": "摩",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Obad": {
+    "id": "recVlXpkRK0TkcxFm",
+    "osisName": "Obad",
+    "bookOrder": 31,
+    "nameZh": "俄巴底亚书",
+    "shortNameZh": "俄",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Jonah": {
+    "id": "recHPjIgqDYfAbySY",
+    "osisName": "Jonah",
+    "bookOrder": 32,
+    "nameZh": "约拿书",
+    "shortNameZh": "拿",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Mic": {
+    "id": "recA2CMdJWbqaoTA0",
+    "osisName": "Mic",
+    "bookOrder": 33,
+    "nameZh": "弥迦书",
+    "shortNameZh": "弥",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Nah": {
+    "id": "recQKyO5TMxwPm4Ky",
+    "osisName": "Nah",
+    "bookOrder": 34,
+    "nameZh": "那鸿书",
+    "shortNameZh": "鸿",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Hab": {
+    "id": "rectOGfyQI1dkl9Jy",
+    "osisName": "Hab",
+    "bookOrder": 35,
+    "nameZh": "哈巴谷书",
+    "shortNameZh": "哈",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Zeph": {
+    "id": "recRmQJUpakFullFM",
+    "osisName": "Zeph",
+    "bookOrder": 36,
+    "nameZh": "西番雅书",
+    "shortNameZh": "番",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Hag": {
+    "id": "recieu3CSdcWH6rMj",
+    "osisName": "Hag",
+    "bookOrder": 37,
+    "nameZh": "哈该书",
+    "shortNameZh": "该",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Zech": {
+    "id": "rec2EEptPS7M8gQC3",
+    "osisName": "Zech",
+    "bookOrder": 38,
+    "nameZh": "撒迦利亚书",
+    "shortNameZh": "亚",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Mal": {
+    "id": "recFNHNgEiPlhRRpQ",
+    "osisName": "Mal",
+    "bookOrder": 39,
+    "nameZh": "玛拉基书",
+    "shortNameZh": "玛",
+    "bookDivZh": "小先知书",
+    "testamentZh": "旧约"
+  },
+  "Matt": {
+    "id": "recEJId5B98HV0x6D",
+    "osisName": "Matt",
+    "bookOrder": 40,
+    "nameZh": "马太福音",
+    "shortNameZh": "太",
+    "bookDivZh": "福音书",
+    "testamentZh": "新约"
+  },
+  "Mark": {
+    "id": "recNvq1wZtB13BbbW",
+    "osisName": "Mark",
+    "bookOrder": 41,
+    "nameZh": "马可福音",
+    "shortNameZh": "可",
+    "bookDivZh": "福音书",
+    "testamentZh": "新约"
+  },
+  "Luke": {
+    "id": "recclIex2hH0wdTST",
+    "osisName": "Luke",
+    "bookOrder": 42,
+    "nameZh": "路加福音",
+    "shortNameZh": "路",
+    "bookDivZh": "福音书",
+    "testamentZh": "新约"
+  },
+  "John": {
+    "id": "recq8W1kWwtVoUlwB",
+    "osisName": "John",
+    "bookOrder": 43,
+    "nameZh": "约翰福音",
+    "shortNameZh": "约",
+    "bookDivZh": "福音书",
+    "testamentZh": "新约"
+  },
+  "Acts": {
+    "id": "recF09FMjRr0gzjQk",
+    "osisName": "Acts",
+    "bookOrder": 44,
+    "nameZh": "使徒行传",
+    "shortNameZh": "徒",
+    "bookDivZh": "教会历史",
+    "testamentZh": "新约"
+  },
+  "Rom": {
+    "id": "recyvIyxRMFob6SoM",
+    "osisName": "Rom",
+    "bookOrder": 45,
+    "nameZh": "罗马书",
+    "shortNameZh": "罗",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "1Cor": {
+    "id": "recVtbTyqtbbtqRC5",
+    "osisName": "1Cor",
+    "bookOrder": 46,
+    "nameZh": "哥林多前书",
+    "shortNameZh": "林前",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "2Cor": {
+    "id": "rec0CTDRtMnNCmQr9",
+    "osisName": "2Cor",
+    "bookOrder": 47,
+    "nameZh": "哥林多后书",
+    "shortNameZh": "林后",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Gal": {
+    "id": "recF3ilKWfSjLzpsj",
+    "osisName": "Gal",
+    "bookOrder": 48,
+    "nameZh": "加拉太书",
+    "shortNameZh": "加",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Eph": {
+    "id": "rec3IwUp30NnnEqSL",
+    "osisName": "Eph",
+    "bookOrder": 49,
+    "nameZh": "以弗所书",
+    "shortNameZh": "弗",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Phil": {
+    "id": "recY95JJhNEzOwMNv",
+    "osisName": "Phil",
+    "bookOrder": 50,
+    "nameZh": "腓立比书",
+    "shortNameZh": "腓",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Col": {
+    "id": "recY37UhYyyAlabnd",
+    "osisName": "Col",
+    "bookOrder": 51,
+    "nameZh": "歌罗西书",
+    "shortNameZh": "西",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "1Thess": {
+    "id": "recDZc63lmQiSe0gn",
+    "osisName": "1Thess",
+    "bookOrder": 52,
+    "nameZh": "帖撒罗尼迦前书",
+    "shortNameZh": "帖前",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "2Thess": {
+    "id": "recnZBkoT7W0SV19v",
+    "osisName": "2Thess",
+    "bookOrder": 53,
+    "nameZh": "帖撒罗尼迦后书",
+    "shortNameZh": "帖后",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "1Tim": {
+    "id": "rec2yyoaHMOHZcynX",
+    "osisName": "1Tim",
+    "bookOrder": 54,
+    "nameZh": "提摩太前书",
+    "shortNameZh": "提前",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "2Tim": {
+    "id": "rec28yVZWWOL1gftz",
+    "osisName": "2Tim",
+    "bookOrder": 55,
+    "nameZh": "提摩太后书",
+    "shortNameZh": "提后",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Titus": {
+    "id": "recZJmtLFS2QnJG2b",
+    "osisName": "Titus",
+    "bookOrder": 56,
+    "nameZh": "提多书",
+    "shortNameZh": "多",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Phlm": {
+    "id": "recZm66X4kEQ7X3j2",
+    "osisName": "Phlm",
+    "bookOrder": 57,
+    "nameZh": "腓利门书",
+    "shortNameZh": "门",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Heb": {
+    "id": "recKvTNUismk1ckEr",
+    "osisName": "Heb",
+    "bookOrder": 58,
+    "nameZh": "希伯来书",
+    "shortNameZh": "来",
+    "bookDivZh": "保罗书信",
+    "testamentZh": "新约"
+  },
+  "Jas": {
+    "id": "recDk5A8p9VHMaXAC",
+    "osisName": "Jas",
+    "bookOrder": 59,
+    "nameZh": "雅各书",
+    "shortNameZh": "雅",
+    "bookDivZh": "普通书信",
+    "testamentZh": "新约"
+  },
+  "1Pet": {
+    "id": "receVE4rg7HzwRays",
+    "osisName": "1Pet",
+    "bookOrder": 60,
+    "nameZh": "彼得前书",
+    "shortNameZh": "彼前",
+    "bookDivZh": "普通书信",
+    "testamentZh": "新约"
+  },
+  "2Pet": {
+    "id": "recFNtUGO3RQUDGPv",
+    "osisName": "2Pet",
+    "bookOrder": 61,
+    "nameZh": "彼得后书",
+    "shortNameZh": "彼后",
+    "bookDivZh": "普通书信",
+    "testamentZh": "新约"
+  },
+  "1John": {
+    "id": "recnCKWpaf0b7Q1dy",
+    "osisName": "1John",
+    "bookOrder": 62,
+    "nameZh": "约翰一书",
+    "shortNameZh": "约一",
+    "bookDivZh": "普通书信",
+    "testamentZh": "新约"
+  },
+  "2John": {
+    "id": "recvfX2A1wSqR2QiC",
+    "osisName": "2John",
+    "bookOrder": 63,
+    "nameZh": "约翰二书",
+    "shortNameZh": "约二",
+    "bookDivZh": "普通书信",
+    "testamentZh": "新约"
+  },
+  "3John": {
+    "id": "recMApftYXBHE8lV5",
+    "osisName": "3John",
+    "bookOrder": 64,
+    "nameZh": "约翰三书",
+    "shortNameZh": "约三",
+    "bookDivZh": "普通书信",
+    "testamentZh": "新约"
+  },
+  "Jude": {
+    "id": "rec2ddtGk1mJxYoy4",
+    "osisName": "Jude",
+    "bookOrder": 65,
+    "nameZh": "犹大书",
+    "shortNameZh": "犹",
+    "bookDivZh": "普通书信",
+    "testamentZh": "新约"
+  },
+  "Rev": {
+    "id": "recUbhyLLUrl849r7",
+    "osisName": "Rev",
+    "bookOrder": 66,
+    "nameZh": "启示录",
+    "shortNameZh": "启",
+    "bookDivZh": "Revelation",
+    "testamentZh": "新约"
+  }
+}
